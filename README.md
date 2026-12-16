@@ -1,12 +1,4 @@
-# Hi, I'm Bhoomi 👋
 
-### Robotics Engineering Student | Robotics & AI Enthusiast
-
-I'm a third-year Robotics Engineering student interested in
-building intelligent robotic systems.
-
-I enjoy working at the intersection of software, hardware,
-robotics, and artificial intelligence.
 
 
 <h1 align="center">Hi 👋, I'm Bhoomi</h1>
