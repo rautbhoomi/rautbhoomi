@@ -5,7 +5,7 @@
 <h3 align="center">Robotics Engineering Student | Robotics & AI Enthusiast
 
 I'm a Second-year Robotics Engineering student interested in
-building intelligent robotic systems.
+building intelligent robotic systems and physical AI.
 
 I enjoy working at the intersection of software, hardware,
 robotics, and artificial intelligence.</h3>
